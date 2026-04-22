@@ -1,2 +1,2 @@
-Django==6.0.1
-urllib3==2.5.1
+Django==6.0.4
+urllib3==2.6.3

@@ -52,7 +52,7 @@ Workflow `Security audit` на гілці `main` завершується з ч�
 статусом — саме це є коректною поведінкою демонстрації: pip-audit
 виявляє відомі CVE у пакетах, які закріплені у `requirements.txt`.
 Після заміни вмісту файла на версії з `requirements-fixed.txt`
-(`Django==6.0.1`, `urllib3==2.5.1`) pipeline стає зеленим.
+(`Django==6.0.4`, `urllib3==2.6.3`) pipeline стає зеленим.
 
 ## Посилання
 
